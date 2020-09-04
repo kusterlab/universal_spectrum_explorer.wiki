@@ -1,7 +1,13 @@
 # Welcome to the Universal Spectrum Explorer (USE) wiki!
 
 ## API
-If you want to add you're own resource for spectral retrieval, it is enough to adhere to this minimal REST interface.
+If you want to add you're own resource for spectral retrieval, it is enough to adhere to this minimal REST interface. 
+
+You can simulate the necessary interface via `curl`
+```bash
+curl 'https://www.proteomicsdb.org/logic/api/getFragmentationPrediction.xsjs' \
+  --data-binary '{"sequence":["AEAEAQAEELSFPR"],"charge":[2],"ce":[30],"mods":[""]}' 
+```
 ## API request
 - Please make your endpoint ready to receive Cross-site requests
 - Request payload
