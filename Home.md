@@ -1,1 +1,53 @@
-Welcome to the universal_spectrum_explorer wiki!
+# Welcome to the Universal Spectrum Explorer (USE) wiki!
+
+## API
+If you want to add you're own resource for spectral retrieval, it is enough to adhere to this minimal REST interface.
+## API request
+- Please make your endpoint ready to receive Cross-site requests
+- Request payload
+```json
+{
+   "sequence":[
+      "AEAEAQAEELSFPR"
+   ],
+   "charge":[
+      2
+   ],
+   "ce":[
+      30
+   ],
+   "mods":[
+      ""
+   ]
+}
+```
+
+### API response
+```json
+
+[
+   {
+      "sequence":"AEAEAQAEELSFPR",
+      "precursorCharge":2,
+      "collissionEnergy":30,
+      "ions":[
+         {
+            "mz":175.118951167,
+            "ion":"y", //optional
+            "number":1, //optional
+            "charge":1, //optional
+            "intensity":0.06837461749793393
+         },
+         {
+            "mz":201.086976467,
+            "ion":"b", //optional
+            "number":2, //optional
+            "charge":1, //optional
+            "intensity":0.6250307118447209
+         },
+         ]
+   }
+]
+
+
+```
