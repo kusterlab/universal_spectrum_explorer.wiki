@@ -76,3 +76,10 @@ Modification string representation is defined in [Modification.txt](https://gith
 
 
 ```
+
+## Integration into the USE
+If an external source adheres to a similar interface as described above, the first test would be replace the URL of Prosit in the [controller.js](https://github.com/kusterlab/universal_spectrum_explorer/blob/572cb12942a7ec27d6543c8db4f6c841ff5fca09/support/js/internal/controllers.js#L403).
+
+If this initial test is successful:
+1. Add another button in the [UI](https://github.com/kusterlab/universal_spectrum_explorer/blob/572cb12942a7ec27d6543c8db4f6c841ff5fca09/UniversalSpectrumExplorer.html#L185)
+2. Register a callback in the [controller](https://github.com/kusterlab/universal_spectrum_explorer/blob/572cb12942a7ec27d6543c8db4f6c841ff5fca09/support/js/internal/controllers.js#L400-L434)
