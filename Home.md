@@ -27,6 +27,25 @@ curl 'https://www.proteomicsdb.org/logic/api/getFragmentationPrediction.xsjs' \
    ]
 }
 ```
+### Modified peptide example
+Modification string representation is defined in [Modification.txt](https://github.com/kusterlab/universal_spectrum_explorer/blob/572cb12942a7ec27d6543c8db4f6c841ff5fca09/support/mods/Modifications.txt). But user can also define new modifications on-the-fly in the UI.
+```json
+{
+   "sequence": [
+      "MAEAEAQAEELSFP"
+   ],
+   "charge": [
+      2
+   ],
+   "ce": [
+      30
+   ],
+   "mods": [
+      "Oxidation@M1"
+   ]
+}
+```
+
 
 ### API response
 ```json
